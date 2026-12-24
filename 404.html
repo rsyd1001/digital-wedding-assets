@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opening wedding invitation…</title>
+<script>
+(function () {
+  var l = window.location;
+  var keep = l.hostname === "rsyd1001.github.io" ? 1 : 0;
+  var base = l.pathname.split("/").slice(0, 1 + keep).join("/");
+  var route = l.pathname.slice(base.length).replace(/^\\//, "");
+  var query = l.search ? "&" + l.search.slice(1).replace(/&/g, "~and~") : "";
+  l.replace(l.protocol + "//" + l.hostname + (l.port ? ":" + l.port : "") + base + "/?/" + route.replace(/&/g, "~and~") + query + l.hash);
+})();
+</script>
+</head>
+<body>Opening invitation…</body>
+</html>
